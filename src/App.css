@@ -212,7 +212,11 @@ section{
 
 /* ===== ABOUT ===== */
 section.about .about-me-img {
-    height: 450px;
+    height: 580px;
+    width: 423px;
+    margin-left: -90px;
+    margin-top: -50px;
+    object-fit: cover;
     display: block;
  
     transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94),
