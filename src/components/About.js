@@ -6,7 +6,7 @@ function About() {
     <section id="about" className="about">
       <div className="container flex items-center about-inner-wrap">
         <div className="flex-1">
-          <img className="about-me-img" src="/images/man1.jpeg" alt="" />
+          <img className="about-me-img" src="/images/cover.jpeg" alt="" />
         </div>
 
         <div className="flex-1 right">
