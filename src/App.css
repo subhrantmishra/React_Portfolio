@@ -160,11 +160,11 @@ header nav .right {
 }
 
 .hero .left img {
-    width: 470px;
+    width: 400px;
     position: absolute;
     top: -0%;
-    left: -50px;
-    border-radius: 50%;
+    left: -70px;
+    border-radius: 0;
  
     /* Smooth scale transition */
     transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94),
